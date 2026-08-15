@@ -1,0 +1,74 @@
+Iris Statistical Pattern Recognition System
+Pipeline: Input Data -> Feature Representation -> Learning -> Probability Estimation -> Gaussian Model -> Discriminant Function -> Classification -> Decision Surface -> Performance Evaluation
+
+
+Probability and statistical analysis
+  Features used: PetalLengthCm, PetalWidthCm
+
+Class: Iris-setosa
+  Prior probability: 0.333333
+  Mean vector: [1.44286 0.23143]
+  Variance vector: [0.03311 0.00928]
+  Covariance matrix:
+[[0.03311 0.00391]
+ [0.00391 0.00928]]
+
+Class: Iris-versicolor
+  Prior probability: 0.333333
+  Mean vector: [4.36    1.35714]
+  Variance vector: [0.16012 0.03958]
+  Covariance matrix:
+[[0.16012 0.05971]
+ [0.05971 0.03958]]
+
+Class: Iris-virginica
+  Prior probability: 0.333333
+  Mean vector: [5.61429 2.06857]
+  Variance vector: [0.27303 0.07692]
+  Covariance matrix:
+[[0.27303 0.03046]
+ [0.03046 0.07693]]
+
+Unknown pattern analysis
+  Input pattern: [4.8 1.8]
+  Iris-setosa:
+    Prior P(setosa) = 0.333333
+    Conditional probability density p(x|setosa) = 0.0000000000
+    Joint probability p(x,setosa) = 0.0000000000
+    Posterior probability P(setosa|x) = 0.0000000000
+    Discriminant g_setosa(x) = -247.0044114524
+  Iris-versicolor:
+    Prior P(versicolor) = 0.333333
+    Conditional probability density p(x|versicolor) = 0.1750738682
+    Joint probability p(x,versicolor) = 0.0583579561
+    Posterior probability P(versicolor|x) = 0.3941847503
+    Discriminant g_versicolor(x) = -2.8411595786
+  Iris-virginica:
+    Prior P(virginica) = 0.333333
+    Conditional probability density p(x|virginica) = 0.2690677890
+    Joint probability p(x,virginica) = 0.0896892630
+    Posterior probability P(virginica|x) = 0.6058152497
+    Discriminant g_virginica(x) = -2.4114042162
+  Predicted class by minimum-error-rate rule: Iris-virginica
+
+Performance evaluation
+  Accuracy: 0.9333
+  Confusion matrix rows=actual, columns=predicted:
+[[15  0  0]
+ [ 0 15  0]
+ [ 0  3 12]]
+
+Learning and adaptation
+  Added 6 Iris-virginica-like patterns near the versicolor/virginica boundary.
+  Re-estimated priors, means, variances, covariances, and decision surfaces after adding data.
+  Compare outputs/learning_adaptation.png and outputs/decision_surface_adapted.png.
+
+Generated graphical outputs:
+  /Users/pranesh/Uni Stuff/SEMESTER 7/Pattern Recognition/Coding Activity/Unit 1/outputs/input_patterns.png
+  /Users/pranesh/Uni Stuff/SEMESTER 7/Pattern Recognition/Coding Activity/Unit 1/outputs/class_distribution.png
+  /Users/pranesh/Uni Stuff/SEMESTER 7/Pattern Recognition/Coding Activity/Unit 1/outputs/gaussian_density_contours.png
+  /Users/pranesh/Uni Stuff/SEMESTER 7/Pattern Recognition/Coding Activity/Unit 1/outputs/decision_surface.png
+  /Users/pranesh/Uni Stuff/SEMESTER 7/Pattern Recognition/Coding Activity/Unit 1/outputs/decision_surface_unknown.png
+  /Users/pranesh/Uni Stuff/SEMESTER 7/Pattern Recognition/Coding Activity/Unit 1/outputs/confusion_matrix.png
+  /Users/pranesh/Uni Stuff/SEMESTER 7/Pattern Recognition/Coding Activity/Unit 1/outputs/learning_adaptation.png
+  /Users/pranesh/Uni Stuff/SEMESTER 7/Pattern Recognition/Coding Activity/Unit 1/outputs/decision_surface_adapted.png
